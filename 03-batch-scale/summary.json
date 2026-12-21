@@ -1,0 +1,51 @@
+{
+    "records": 200,
+    "completed_records": 200,
+    "outcome": "Generation and recovery completed successfully. The final judge acceptance rate was 0%, below the 50% target.",
+    "job_ids": [
+        "aijob-e00zmd8bxjrxp2h614",
+        "aijob-e00dbt4pffs17vxh55",
+        "aijob-e00bfm4grcrpkkbq2n",
+        "aijob-e00jaq507ykrb1zxcv",
+        "aijob-e00sdgvft896qm91jt",
+        "aijob-e00k6nnxgfnyazxm34",
+        "aijob-e00zg52j91mjz8p549",
+        "aijob-e00bdpep98ddqa46jk",
+        "aijob-e00ezr3x07sx6gbe0v"
+    ],
+    "peak_parallel_jobs": 1,
+    "actual_wall_min": 72.95,
+    "total_cost_usd": 0.9078,
+    "accepted_illustrations": 0,
+    "reviewed_illustrations": 200,
+    "completed_before_interruption": [
+        "k51",
+        "k52",
+        "k53",
+        "k54",
+        "k55"
+    ],
+    "generated_on_resume": [
+        "k56",
+        "k57",
+        "k58",
+        "k59",
+        "k60",
+        "k61",
+        "k62",
+        "k63",
+        "k64",
+        "k65",
+        "k66",
+        "k67",
+        "k68",
+        "k69",
+        "k70",
+        "k71",
+        "k72",
+        "k73",
+        "k74",
+        "k75"
+    ],
+    "regenerated_count": 0
+}
